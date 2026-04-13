@@ -9,4 +9,5 @@ export default defineConfig({
     tailwind(),
     svgr(),
   ],
+  base: '/life-coffe/',
 })

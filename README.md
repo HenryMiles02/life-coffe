@@ -1,73 +1,104 @@
-# React + TypeScript + Vite
+# ☕ Life Coffee
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto de cafeteria desenvolvido como parte do meu portfólio, com foco em **boas práticas de front-end, componentização e experiência do usuário**.
 
-Currently, two official plugins are available:
+A aplicação simula o site de uma cafeteria moderna, apresentando produtos, identidade visual e uma interface agradável e responsiva.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Demonstração
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 Acesse o projeto:  
+👉 https://henrymiles02.github.io/life-coffe/
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🎯 Objetivo
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Este projeto foi desenvolvido com o objetivo de:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- Praticar **React com TypeScript**
+- Aplicar **componentização e reutilização de código**
+- Trabalhar com **estilização moderna utilizando Tailwind CSS**
+- Criar uma interface **responsiva e visualmente atrativa**
+- Simular um projeto real para portfólio
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
+
+## 🛠️ Tecnologias utilizadas
+
+-  React
+-  TypeScript
+-  Tailwind CSS
+-  Vite
+
+---
+
+## 🧩 Funcionalidades
+
+- Layout moderno e responsivo
+- Componentes reutilizáveis
+- Navegação fluida
+- Seções de produtos e apresentação da cafeteria
+- Interface otimizada para diferentes dispositivos
+
+---
+
+## ⚙️ Como rodar o projeto
+
+```bash
+# Clone o repositório
+git clone https://github.com/HenryMiles02/life-coffe.git
+
+# Acesse a pasta
+cd life-coffe
+
+# Instale as dependências
+npm install
+
+# Rode o projeto
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+--- 
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 📦 Deploy
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+O projeto foi publicado utilizando **GitHub Pages**.
+
+```bash
+npm run build
+npm run deploy
 ```
+
+---
+
+## 💡 Aprendizados
+
+Durante o desenvolvimento deste projeto, aprofundei conhecimentos em:
+
+- Estruturação de projetos com React
+- Tipagem com TypeScript
+- Organização de componentes
+- Boas práticas de CSS com Tailwind
+- Deploy de aplicações front-end
+
+---
+
+## 📌 Melhorias futuras
+- Integração com API (cardápio dinâmico)
+- Sistema de carrinho de compras
+- Dark mode aprimorado
+- Animações mais avançadas
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Carlos Henrique**
+
+---
+
+📄 Licença
+
+Este projeto foi desenvolvido para fins de portfólio e aprendizado.
